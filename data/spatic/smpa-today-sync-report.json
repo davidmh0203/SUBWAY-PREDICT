@@ -1,68 +1,47 @@
 {
-  "finishedAt": "2026-11-28T04:09:29.013Z",
+  "finishedAt": "2026-11-28T17:42:27.834Z",
   "mode": "same-day",
-  "kstHour": 13,
+  "kstHour": 2,
   "afterHoursFrom": 18,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "window": [
-    "2026-11-28"
+    "2026-11-29"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 6,
-  "withPersonnel": 6,
+  "assemblies": 3,
+  "withPersonnel": 3,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 6,
+  "eventsWritten": 3,
   "totals": {
-    "events": 14661,
-    "posts": 2502
+    "events": 14664,
+    "posts": 2503
   },
   "samples": [
     {
-      "post_id": "smpa-00344243",
-      "event_date": "2026-11-28",
-      "time_raw": "11:30~16:00",
-      "place": "동화면세점 -> 을지로1R -> 동화면세점 <세종대로 등>",
-      "personnel_raw": "50,000명"
-    },
-    {
-      "post_id": "smpa-00344243",
-      "event_date": "2026-11-28",
-      "time_raw": "13:00~15:00",
-      "place": "보신각 -> 광화문R -> 보신각 <관철동 등>",
+      "post_id": "smpa-00344244",
+      "event_date": "2026-11-29",
+      "time_raw": "09:30~10:30",
+      "place": "평강제일교회 앞 <오류동>",
       "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00344243",
-      "event_date": "2026-11-28",
-      "time_raw": "13:30~18:00",
-      "place": "탑골공원 -> 종2R -> 사랑채 동측 건너편 <효자로 등>",
-      "personnel_raw": "3,000명"
+      "post_id": "smpa-00344244",
+      "event_date": "2026-11-29",
+      "time_raw": "11:00~13:00",
+      "place": "동화면세점 앞 <태평로1가>",
+      "personnel_raw": "10,000명"
     },
     {
-      "post_id": "smpa-00344243",
-      "event_date": "2026-11-28",
-      "time_raw": "14:00~16:30",
-      "place": "파고다타워 <-> 신논현역 <강남대로 등>",
-      "personnel_raw": "1,000명"
-    },
-    {
-      "post_id": "smpa-00344243",
-      "event_date": "2026-11-28",
-      "time_raw": "16:00~19:00",
-      "place": "중앙공소청 서문 -> 씨티빌딩 <강남대로 등>",
-      "personnel_raw": "5,000명"
-    },
-    {
-      "post_id": "smpa-00344243",
-      "event_date": "2026-11-28",
-      "time_raw": "17:00~19:00",
-      "place": "국회의사당역 5出 앞 <여의도동>",
-      "personnel_raw": "3,000명"
+      "post_id": "smpa-00344244",
+      "event_date": "2026-11-29",
+      "time_raw": "14:00~17:00",
+      "place": "사랑채 동측 건너편 -> 대한문 <효자로 등>",
+      "personnel_raw": "200명"
     }
   ]
 }
