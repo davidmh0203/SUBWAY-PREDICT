@@ -1,47 +1,54 @@
 {
-  "finishedAt": "2026-11-29T03:11:18.142Z",
+  "finishedAt": "2026-11-29T18:05:22.454Z",
   "mode": "same-day",
-  "kstHour": 12,
+  "kstHour": 3,
   "afterHoursFrom": 18,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "window": [
-    "2026-11-29"
+    "2026-11-30"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 3,
-  "withPersonnel": 3,
+  "assemblies": 4,
+  "withPersonnel": 4,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 3,
+  "eventsWritten": 4,
   "totals": {
-    "events": 14664,
-    "posts": 2503
+    "events": 14668,
+    "posts": 2504
   },
   "samples": [
     {
-      "post_id": "smpa-00344244",
-      "event_date": "2026-11-29",
-      "time_raw": "09:30~10:30",
-      "place": "평강제일교회 앞 <오류동>",
+      "post_id": "smpa-00344245",
+      "event_date": "2026-11-30",
+      "time_raw": "10:00~19:00",
+      "place": "국회 앞 사랑채 동측 건너편 <여의도 등>",
+      "personnel_raw": "100명"
+    },
+    {
+      "post_id": "smpa-00344245",
+      "event_date": "2026-11-30",
+      "time_raw": "10:30~13:00",
+      "place": "하나증권 후문 앞 -> 여의도 일대 <여의도>",
+      "personnel_raw": "300명"
+    },
+    {
+      "post_id": "smpa-00344245",
+      "event_date": "2026-11-30",
+      "time_raw": "14:00~15:20",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
       "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00344244",
-      "event_date": "2026-11-29",
-      "time_raw": "11:00~13:00",
-      "place": "동화면세점 앞 <태평로1가>",
-      "personnel_raw": "10,000명"
-    },
-    {
-      "post_id": "smpa-00344244",
-      "event_date": "2026-11-29",
-      "time_raw": "14:00~17:00",
-      "place": "사랑채 동측 건너편 -> 대한문 <효자로 등>",
-      "personnel_raw": "200명"
+      "post_id": "smpa-00344245",
+      "event_date": "2026-11-30",
+      "time_raw": "19:00~21:00",
+      "place": "민주당사 앞 <여의도동>",
+      "personnel_raw": "500명"
     }
   ]
 }
