@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-11-30T03:39:21.865Z",
+  "finishedAt": "2026-11-30T22:49:36.537Z",
   "mode": "same-day",
-  "kstHour": 12,
+  "kstHour": 7,
   "afterHoursFrom": 18,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "window": [
-    "2026-11-30"
+    "2026-12-01"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,36 +18,36 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14668,
-    "posts": 2504
+    "events": 14672,
+    "posts": 2505
   },
   "samples": [
     {
-      "post_id": "smpa-00344245",
-      "event_date": "2026-11-30",
-      "time_raw": "10:00~19:00",
-      "place": "국회 앞 사랑채 동측 건너편 <여의도 등>",
-      "personnel_raw": "100명"
+      "post_id": "smpa-00344334",
+      "event_date": "2026-12-01",
+      "time_raw": "14:00~16:30",
+      "place": "보신각 -> 고궁박물관 남측 <관철동 등>",
+      "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00344245",
-      "event_date": "2026-11-30",
-      "time_raw": "10:30~13:00",
-      "place": "하나증권 후문 앞 -> 여의도 일대 <여의도>",
-      "personnel_raw": "300명"
+      "post_id": "smpa-00344334",
+      "event_date": "2026-12-01",
+      "time_raw": "14:00~15:00",
+      "place": "민주당 중앙당사 앞 <여의도>",
+      "personnel_raw": "2,000명"
     },
     {
-      "post_id": "smpa-00344245",
-      "event_date": "2026-11-30",
-      "time_raw": "14:00~15:20",
-      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
-      "personnel_raw": "1,000명"
+      "post_id": "smpa-00344334",
+      "event_date": "2026-12-01",
+      "time_raw": "19:00~20:00",
+      "place": "세종호텔 앞 <명동>",
+      "personnel_raw": "200명"
     },
     {
-      "post_id": "smpa-00344245",
-      "event_date": "2026-11-30",
-      "time_raw": "19:00~21:00",
-      "place": "민주당사 앞 <여의도동>",
+      "post_id": "smpa-00344334",
+      "event_date": "2026-12-01",
+      "time_raw": "19:30~20:30",
+      "place": "청량리역 돌계단 <전농동>",
       "personnel_raw": "500명"
     }
   ]
