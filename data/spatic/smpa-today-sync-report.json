@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-01T04:02:43.539Z",
-  "mode": "same-day",
-  "kstHour": 13,
+  "finishedAt": "2026-12-01T11:07:42.131Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 20,
   "afterHoursFrom": 18,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "window": [
-    "2026-12-01"
+    "2026-12-02"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,36 +18,36 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14672,
-    "posts": 2505
+    "events": 14676,
+    "posts": 2506
   },
   "samples": [
     {
-      "post_id": "smpa-00344334",
-      "event_date": "2026-12-01",
-      "time_raw": "14:00~16:30",
-      "place": "보신각 -> 고궁박물관 남측 <관철동 등>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00344420",
+      "event_date": "2026-12-02",
+      "time_raw": "10:30~12:00",
+      "place": "KB국민카드 앞 <당주동>",
+      "personnel_raw": "300명"
     },
     {
-      "post_id": "smpa-00344334",
-      "event_date": "2026-12-01",
-      "time_raw": "14:00~15:00",
-      "place": "민주당 중앙당사 앞 <여의도>",
-      "personnel_raw": "2,000명"
-    },
-    {
-      "post_id": "smpa-00344334",
-      "event_date": "2026-12-01",
-      "time_raw": "19:00~20:00",
-      "place": "세종호텔 앞 <명동>",
+      "post_id": "smpa-00344420",
+      "event_date": "2026-12-02",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
       "personnel_raw": "200명"
     },
     {
-      "post_id": "smpa-00344334",
-      "event_date": "2026-12-01",
-      "time_raw": "19:30~20:30",
-      "place": "청량리역 돌계단 <전농동>",
+      "post_id": "smpa-00344420",
+      "event_date": "2026-12-02",
+      "time_raw": "15:00~16:00",
+      "place": "서울중앙공소청 서문 앞 <서초동>",
+      "personnel_raw": "5,000명"
+    },
+    {
+      "post_id": "smpa-00344420",
+      "event_date": "2026-12-02",
+      "time_raw": "19:00~20:00",
+      "place": "평강제일교회 앞 <오류동>",
       "personnel_raw": "500명"
     }
   ]
