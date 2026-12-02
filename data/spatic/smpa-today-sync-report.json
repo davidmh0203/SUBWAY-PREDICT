@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-02T07:10:28.421Z",
-  "mode": "same-day",
-  "kstHour": 16,
+  "finishedAt": "2026-12-02T09:13:09.231Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 18,
   "afterHoursFrom": 18,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "window": [
-    "2026-12-02"
+    "2026-12-03"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,36 +18,36 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14676,
-    "posts": 2506
+    "events": 14680,
+    "posts": 2507
   },
   "samples": [
     {
-      "post_id": "smpa-00344420",
-      "event_date": "2026-12-02",
-      "time_raw": "10:30~12:00",
-      "place": "KB국민카드 앞 <당주동>",
-      "personnel_raw": "300명"
+      "post_id": "smpa-00344505",
+      "event_date": "2026-12-03",
+      "time_raw": "13:30~14:40",
+      "place": "한솔제지 앞 <을지로2가>",
+      "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00344420",
-      "event_date": "2026-12-02",
-      "time_raw": "14:00~14:50",
-      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
-      "personnel_raw": "200명"
+      "post_id": "smpa-00344505",
+      "event_date": "2026-12-03",
+      "time_raw": "14:00~15:30",
+      "place": "고궁박물관 앞 -> 영추문 <효자동>",
+      "personnel_raw": "250명"
     },
     {
-      "post_id": "smpa-00344420",
-      "event_date": "2026-12-02",
-      "time_raw": "15:00~16:00",
-      "place": "서울중앙공소청 서문 앞 <서초동>",
-      "personnel_raw": "5,000명"
+      "post_id": "smpa-00344505",
+      "event_date": "2026-12-03",
+      "time_raw": "19:30~20:30",
+      "place": "용산역 광장 <한강로동>",
+      "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00344420",
-      "event_date": "2026-12-02",
-      "time_raw": "19:00~20:00",
-      "place": "평강제일교회 앞 <오류동>",
+      "post_id": "smpa-00344505",
+      "event_date": "2026-12-03",
+      "time_raw": "20:00~23:30",
+      "place": "강남역 11出 -> 일신빌딩 <강남대로 등>",
       "personnel_raw": "500명"
     }
   ]
