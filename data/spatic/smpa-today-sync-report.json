@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-02T17:45:57.947Z",
-  "mode": "same-day",
-  "kstHour": 2,
+  "finishedAt": "2026-12-03T11:54:37.389Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 20,
   "afterHoursFrom": 18,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "window": [
-    "2026-12-03"
+    "2026-12-04"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,36 +18,36 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14680,
-    "posts": 2507
+    "events": 14684,
+    "posts": 2508
   },
   "samples": [
     {
-      "post_id": "smpa-00344505",
-      "event_date": "2026-12-03",
-      "time_raw": "13:30~14:40",
-      "place": "한솔제지 앞 <을지로2가>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00344590",
+      "event_date": "2026-12-04",
+      "time_raw": "06:00~17:00",
+      "place": "노량진 6구역 건설현장 2·5G 앞 <노량진동>",
+      "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00344505",
-      "event_date": "2026-12-03",
-      "time_raw": "14:00~15:30",
-      "place": "고궁박물관 앞 -> 영추문 <효자동>",
-      "personnel_raw": "250명"
+      "post_id": "smpa-00344590",
+      "event_date": "2026-12-04",
+      "time_raw": "06:00~15:00",
+      "place": "포스코이앤씨 건설현장 앞 <순화동>",
+      "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00344505",
-      "event_date": "2026-12-03",
+      "post_id": "smpa-00344590",
+      "event_date": "2026-12-04",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
+      "personnel_raw": "200명"
+    },
+    {
+      "post_id": "smpa-00344590",
+      "event_date": "2026-12-04",
       "time_raw": "19:30~20:30",
-      "place": "용산역 광장 <한강로동>",
-      "personnel_raw": "500명"
-    },
-    {
-      "post_id": "smpa-00344505",
-      "event_date": "2026-12-03",
-      "time_raw": "20:00~23:30",
-      "place": "강남역 11出 -> 일신빌딩 <강남대로 등>",
+      "place": "신도림역 광장 <신도림동>",
       "personnel_raw": "500명"
     }
   ]
