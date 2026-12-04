@@ -1,7 +1,7 @@
 {
-  "finishedAt": "2026-12-04T11:12:58.033Z",
-  "mode": "next-day-after-hours",
-  "kstHour": 20,
+  "finishedAt": "2026-12-04T18:15:50.427Z",
+  "mode": "same-day",
+  "kstHour": 3,
   "afterHoursFrom": 18,
   "date": "2026-12-05",
   "window": [
