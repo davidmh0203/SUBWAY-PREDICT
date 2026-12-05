@@ -1,68 +1,40 @@
 {
-  "finishedAt": "2026-12-05T03:46:33.488Z",
+  "finishedAt": "2026-12-05T18:18:42.564Z",
   "mode": "same-day",
-  "kstHour": 12,
+  "kstHour": 3,
   "afterHoursFrom": 18,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "window": [
-    "2026-12-05"
+    "2026-12-06"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 6,
-  "withPersonnel": 6,
+  "assemblies": 2,
+  "withPersonnel": 2,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 6,
+  "eventsWritten": 2,
   "totals": {
-    "events": 14690,
-    "posts": 2509
+    "events": 14692,
+    "posts": 2510
   },
   "samples": [
     {
-      "post_id": "smpa-00344651",
-      "event_date": "2026-12-05",
-      "time_raw": "11:30~16:00",
-      "place": "동화면세점 앞 -> 을지로1R -> 동화면세점 <세종대로 등>",
-      "personnel_raw": "50,000명"
+      "post_id": "smpa-00344652",
+      "event_date": "2026-12-06",
+      "time_raw": "09:30~10:30",
+      "place": "평강제일교회 앞 <오류동>",
+      "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00344651",
-      "event_date": "2026-12-05",
-      "time_raw": "14:00~16:30",
-      "place": "르메이에르종로타운 -> 사랑채 동측 건너편 <사직로 등>",
+      "post_id": "smpa-00344652",
+      "event_date": "2026-12-06",
+      "time_raw": "11:00~13:00",
+      "place": "동화면세점 앞 <태평로1가>",
       "personnel_raw": "10,000명"
-    },
-    {
-      "post_id": "smpa-00344651",
-      "event_date": "2026-12-05",
-      "time_raw": "14:00~16:30",
-      "place": "흥인지문공원 -> 안국역 4出 <돈화문로 등>",
-      "personnel_raw": "500명"
-    },
-    {
-      "post_id": "smpa-00344651",
-      "event_date": "2026-12-05",
-      "time_raw": "14:00~14:50",
-      "place": "신논현역 7出 -> 교대역 7出 앞 <강남대로 등>",
-      "personnel_raw": "1,000명"
-    },
-    {
-      "post_id": "smpa-00344651",
-      "event_date": "2026-12-05",
-      "time_raw": "14:00~16:30",
-      "place": "파고다타워 <-> 신논현역 <강남대로 등>",
-      "personnel_raw": "1,000명"
-    },
-    {
-      "post_id": "smpa-00344651",
-      "event_date": "2026-12-05",
-      "time_raw": "16:00~19:00",
-      "place": "중앙공소청 서문 -> 씨티빌딩 <강남대로 등>",
-      "personnel_raw": "5,000명"
     }
   ]
 }
