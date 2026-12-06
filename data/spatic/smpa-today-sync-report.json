@@ -1,40 +1,54 @@
 {
-  "finishedAt": "2026-12-06T03:25:39.544Z",
+  "finishedAt": "2026-12-06T18:05:23.721Z",
   "mode": "same-day",
-  "kstHour": 12,
+  "kstHour": 3,
   "afterHoursFrom": 18,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "window": [
-    "2026-12-06"
+    "2026-12-07"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 2,
-  "withPersonnel": 2,
+  "assemblies": 4,
+  "withPersonnel": 4,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 2,
+  "eventsWritten": 4,
   "totals": {
-    "events": 14692,
-    "posts": 2510
+    "events": 14696,
+    "posts": 2511
   },
   "samples": [
     {
-      "post_id": "smpa-00344652",
-      "event_date": "2026-12-06",
-      "time_raw": "09:30~10:30",
-      "place": "평강제일교회 앞 <오류동>",
+      "post_id": "smpa-00344653",
+      "event_date": "2026-12-07",
+      "time_raw": "06:00~17:00",
+      "place": "노량진 6구역 현장 앞 <노량진동>",
       "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00344652",
-      "event_date": "2026-12-06",
-      "time_raw": "11:00~13:00",
-      "place": "동화면세점 앞 <태평로1가>",
-      "personnel_raw": "10,000명"
+      "post_id": "smpa-00344653",
+      "event_date": "2026-12-07",
+      "time_raw": "06:00~15:00",
+      "place": "포스코이앤씨 현장 앞 <순화동>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00344653",
+      "event_date": "2026-12-07",
+      "time_raw": "14:00~15:20",
+      "place": "신논현역 7出 -> 교대역 7出 앞 <강남대로 등>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00344653",
+      "event_date": "2026-12-07",
+      "time_raw": "18:30~20:00",
+      "place": "대경빌딩 앞 <태평로>",
+      "personnel_raw": "500명"
     }
   ]
 }
