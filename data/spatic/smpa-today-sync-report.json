@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-10T04:25:31.348Z",
-  "mode": "same-day",
-  "kstHour": 13,
+  "finishedAt": "2026-12-10T10:42:35.963Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 19,
   "afterHoursFrom": 18,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "window": [
-    "2026-12-10"
+    "2026-12-11"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14709,
-    "posts": 2514
+    "events": 14713,
+    "posts": 2515
   },
   "samples": [
     {
-      "post_id": "smpa-00344892",
-      "event_date": "2026-12-10",
-      "time_raw": "10:00~11:00",
-      "place": "평강제일교회 앞 <오류동>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00344955",
+      "event_date": "2026-12-11",
+      "time_raw": "14:00~16:00",
+      "place": "송현공원 앞 <안국동>",
+      "personnel_raw": "5,000명"
     },
     {
-      "post_id": "smpa-00344892",
-      "event_date": "2026-12-10",
+      "post_id": "smpa-00344955",
+      "event_date": "2026-12-11",
       "time_raw": "14:00~14:50",
       "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
-      "personnel_raw": "1,000명"
+      "personnel_raw": "30명"
     },
     {
-      "post_id": "smpa-00344892",
-      "event_date": "2026-12-10",
-      "time_raw": "16:00~19:00",
-      "place": "국회의사당역 2出 -> 마포대교 -> 광화문 <세종대로 등>",
-      "personnel_raw": "3,000명"
+      "post_id": "smpa-00344955",
+      "event_date": "2026-12-11",
+      "time_raw": "17:00~18:00",
+      "place": "영등포구청 앞 <당산동>",
+      "personnel_raw": "200명"
     },
     {
-      "post_id": "smpa-00344892",
-      "event_date": "2026-12-10",
-      "time_raw": "18:30~22:00",
-      "place": "세종호텔 -> 을1R -> 세종호텔 <명동 등>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00344955",
+      "event_date": "2026-12-11",
+      "time_raw": "19:30~21:00",
+      "place": "서울중앙우체국 -> 의정부터 서측 <퇴계로 등>",
+      "personnel_raw": "100명"
     }
   ]
 }
