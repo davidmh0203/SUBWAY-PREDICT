@@ -1,54 +1,68 @@
 {
-  "finishedAt": "2026-12-11T06:43:36.482Z",
-  "mode": "same-day",
-  "kstHour": 15,
+  "finishedAt": "2026-12-11T11:44:12.865Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 20,
   "afterHoursFrom": 18,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "window": [
-    "2026-12-11"
+    "2026-12-12"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 4,
-  "withPersonnel": 4,
+  "assemblies": 6,
+  "withPersonnel": 6,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 4,
+  "eventsWritten": 6,
   "totals": {
-    "events": 14713,
-    "posts": 2515
+    "events": 14719,
+    "posts": 2516
   },
   "samples": [
     {
-      "post_id": "smpa-00344955",
-      "event_date": "2026-12-11",
-      "time_raw": "14:00~16:00",
-      "place": "송현공원 앞 <안국동>",
-      "personnel_raw": "5,000명"
+      "post_id": "smpa-00345012",
+      "event_date": "2026-12-12",
+      "time_raw": "11:30~16:00",
+      "place": "동화면세점~원표공원 인도 <세종대로>",
+      "personnel_raw": "50,000명"
     },
     {
-      "post_id": "smpa-00344955",
-      "event_date": "2026-12-11",
+      "post_id": "smpa-00345012",
+      "event_date": "2026-12-12",
+      "time_raw": "12:30~18:00",
+      "place": "서울역 4出 → 종로3가역 14出 <퇴계로 등>",
+      "personnel_raw": "2,000명"
+    },
+    {
+      "post_id": "smpa-00345012",
+      "event_date": "2026-12-12",
+      "time_raw": "13:30~18:00",
+      "place": "탑골공원 → 청와대 사랑채 <효자로 등>",
+      "personnel_raw": "3,000명"
+    },
+    {
+      "post_id": "smpa-00345012",
+      "event_date": "2026-12-12",
       "time_raw": "14:00~14:50",
-      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
-      "personnel_raw": "30명"
-    },
-    {
-      "post_id": "smpa-00344955",
-      "event_date": "2026-12-11",
-      "time_raw": "17:00~18:00",
-      "place": "영등포구청 앞 <당산동>",
+      "place": "신논현역 7出 → 교대역 3出 <강남대로 등>",
       "personnel_raw": "200명"
     },
     {
-      "post_id": "smpa-00344955",
-      "event_date": "2026-12-11",
-      "time_raw": "19:30~21:00",
-      "place": "서울중앙우체국 -> 의정부터 서측 <퇴계로 등>",
-      "personnel_raw": "100명"
+      "post_id": "smpa-00345012",
+      "event_date": "2026-12-12",
+      "time_raw": "14:00~16:00",
+      "place": "보신각 앞 → 경호안전교육원 건너편 <관철동 등>",
+      "personnel_raw": "500명"
+    },
+    {
+      "post_id": "smpa-00345012",
+      "event_date": "2026-12-12",
+      "time_raw": "16:00~19:00",
+      "place": "중앙공소청 서문 → 씨티빌딩 <강남대로 등>",
+      "personnel_raw": "5,000명"
     }
   ]
 }
