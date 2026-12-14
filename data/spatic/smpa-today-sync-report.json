@@ -1,25 +1,54 @@
 {
-  "finishedAt": "2026-12-14T04:30:49.725Z",
-  "mode": "same-day",
-  "kstHour": 13,
+  "finishedAt": "2026-12-14T10:08:59.142Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 19,
   "afterHoursFrom": 18,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "window": [
-    "2026-12-14"
+    "2026-12-15"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 0,
-  "withPersonnel": 0,
-  "empty": 1,
+  "assemblies": 4,
+  "withPersonnel": 4,
+  "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 0,
+  "eventsWritten": 4,
   "totals": {
-    "events": 14723,
-    "posts": 2518
+    "events": 14727,
+    "posts": 2519
   },
-  "samples": []
+  "samples": [
+    {
+      "post_id": "smpa-00345113",
+      "event_date": "2026-12-15",
+      "time_raw": "13:00~15:00",
+      "place": "무림제지 본사 앞 <신사동>",
+      "personnel_raw": "300명"
+    },
+    {
+      "post_id": "smpa-00345113",
+      "event_date": "2026-12-15",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00345113",
+      "event_date": "2026-12-15",
+      "time_raw": "19:00~20:50",
+      "place": "동화면세점 -> 사랑채 동측 건너편 <세종대로 등>",
+      "personnel_raw": "10,000명"
+    },
+    {
+      "post_id": "smpa-00345113",
+      "event_date": "2026-12-15",
+      "time_raw": "19:00~22:00",
+      "place": "롯데캐슬아이비 -> 민주당사 <여의도동 등>",
+      "personnel_raw": "150명"
+    }
+  ]
 }
