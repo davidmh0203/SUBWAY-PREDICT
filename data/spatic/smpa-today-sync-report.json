@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-15T06:55:14.066Z",
-  "mode": "same-day",
-  "kstHour": 15,
+  "finishedAt": "2026-12-15T10:56:28.200Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 19,
   "afterHoursFrom": 18,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "window": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14727,
-    "posts": 2519
+    "events": 14731,
+    "posts": 2520
   },
   "samples": [
     {
-      "post_id": "smpa-00345113",
-      "event_date": "2026-12-15",
-      "time_raw": "13:00~15:00",
-      "place": "무림제지 본사 앞 <신사동>",
-      "personnel_raw": "300명"
+      "post_id": "smpa-00345205",
+      "event_date": "2026-12-16",
+      "time_raw": "12:00~17:00",
+      "place": "정곡빌딩 남관 <-> 신논현역R <서초대로 등>",
+      "personnel_raw": "2,000명"
     },
     {
-      "post_id": "smpa-00345113",
-      "event_date": "2026-12-15",
-      "time_raw": "14:00~14:50",
-      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
+      "post_id": "smpa-00345205",
+      "event_date": "2026-12-16",
+      "time_raw": "15:00~16:30",
+      "place": "사랑채 동측 건너편 <효자동>",
       "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00345113",
-      "event_date": "2026-12-15",
-      "time_raw": "19:00~20:50",
-      "place": "동화면세점 -> 사랑채 동측 건너편 <세종대로 등>",
-      "personnel_raw": "10,000명"
+      "post_id": "smpa-00345205",
+      "event_date": "2026-12-16",
+      "time_raw": "18:00~19:00",
+      "place": "동화면세점 앞 <세종로>",
+      "personnel_raw": "5,000명"
     },
     {
-      "post_id": "smpa-00345113",
-      "event_date": "2026-12-15",
-      "time_raw": "19:00~22:00",
-      "place": "롯데캐슬아이비 -> 민주당사 <여의도동 등>",
-      "personnel_raw": "150명"
+      "post_id": "smpa-00345205",
+      "event_date": "2026-12-16",
+      "time_raw": "19:00~20:00",
+      "place": "평강제일교회 앞 <오류동>",
+      "personnel_raw": "500명"
     }
   ]
 }
