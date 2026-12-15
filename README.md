@@ -5,6 +5,20 @@
 
 **라이브 데모:** https://subway-predict-dashboard.vercel.app
 
+## 문제 정의와 해결 방식
+
+최단 시간만으로는 혼잡한 통근 경험을 충분히 설명하기 어렵습니다. 출발·도착·시간을 입력받아 경로와 혼잡 정보를 함께 보여주는 방식으로 선택을 돕습니다.
+
+| 문제 | 구현 방식 | 주요 코드 |
+| --- | --- | --- |
+| 경로의 시간과 혼잡도를 함께 비교하기 어려움 | 경로 검색 결과와 시간대별 혼잡 차트 구성 | 프론트 화면·경로 API |
+| 외부 경로 API 연결 실패 | 클라이언트 fallback과 서버 캐시·mock 경로 분리 | backend/app/odsay_service.py |
+| 역 이름·식별자 기준이 달라짐 | 역 레지스트리와 타입 정의 | backend/app/station_registry.py |
+| 기능별 API와 처리 로직이 한곳에 모임 | 라우터·서비스·외부 클라이언트 분리 | backend/app/routers/ |
+| 개인 설정을 다시 활용하기 | 사용자 인증·즐겨찾기·캘린더 라우터 구성 | auth.py·favorites.py·calendar.py |
+
+현재 표시 데이터는 실행 모드와 외부 서비스 설정에 따라 실제 API, 모델 결과 또는 목업일 수 있습니다. 예측 정확도나 실시간 혼잡 측정값으로 일괄 해석하지 않습니다.
+
 ## 주요 화면
 
 | 화면 | 설명 |
@@ -16,7 +30,7 @@
 
 ## 기술 스택
 
-React (JSX) · Vite · Tailwind CSS · Recharts · FastAPI (백엔드, `backend/`)
+React (JSX) · Vite · Tailwind CSS · Recharts · FastAPI · SQLAlchemy · bcrypt/JWT · httpx · pandas/scikit-learn/LightGBM/XGBoost 관련 모델 의존성 (백엔드, `backend/`)
 
 ## 실행 방법
 
