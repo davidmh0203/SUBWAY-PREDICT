@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-16T06:43:40.343Z",
-  "mode": "same-day",
-  "kstHour": 15,
+  "finishedAt": "2026-12-16T09:57:01.088Z",
+  "mode": "next-day-after-hours",
+  "kstHour": 18,
   "afterHoursFrom": 18,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "window": [
-    "2026-12-16"
+    "2026-12-17"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14731,
-    "posts": 2520
+    "events": 14735,
+    "posts": 2521
   },
   "samples": [
     {
-      "post_id": "smpa-00345205",
-      "event_date": "2026-12-16",
-      "time_raw": "12:00~17:00",
-      "place": "정곡빌딩 남관 <-> 신논현역R <서초대로 등>",
-      "personnel_raw": "2,000명"
+      "post_id": "smpa-00345264",
+      "event_date": "2026-12-17",
+      "time_raw": "10:00~11:00",
+      "place": "평강제일교회 앞 <오류동>",
+      "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00345205",
-      "event_date": "2026-12-16",
-      "time_raw": "15:00~16:30",
-      "place": "사랑채 동측 건너편 <효자동>",
+      "post_id": "smpa-00345264",
+      "event_date": "2026-12-17",
+      "time_raw": "15:00~16:00",
+      "place": "서울성모병원 앞 <반포동>",
+      "personnel_raw": "500명"
+    },
+    {
+      "post_id": "smpa-00345264",
+      "event_date": "2026-12-17",
+      "time_raw": "17:00~19:00",
+      "place": "능라도 앞 <서초동>",
       "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00345205",
-      "event_date": "2026-12-16",
-      "time_raw": "18:00~19:00",
-      "place": "동화면세점 앞 <세종로>",
-      "personnel_raw": "5,000명"
-    },
-    {
-      "post_id": "smpa-00345205",
-      "event_date": "2026-12-16",
-      "time_raw": "19:00~20:00",
-      "place": "평강제일교회 앞 <오류동>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00345264",
+      "event_date": "2026-12-17",
+      "time_raw": "19:00~21:00",
+      "place": "사랑채 동측 건너편 -> 송현공원 <효자동 등>",
+      "personnel_raw": "120명"
     }
   ]
 }
