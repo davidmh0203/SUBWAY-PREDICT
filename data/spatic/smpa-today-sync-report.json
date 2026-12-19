@@ -1,68 +1,47 @@
 {
-  "finishedAt": "2026-12-19T01:34:03.891Z",
+  "finishedAt": "2026-12-19T15:06:23.734Z",
   "mode": "same-day",
-  "kstHour": 10,
+  "kstHour": 0,
   "afterHoursFrom": 18,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "window": [
-    "2026-12-19"
+    "2026-12-20"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 6,
-  "withPersonnel": 6,
+  "assemblies": 3,
+  "withPersonnel": 3,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 6,
+  "eventsWritten": 3,
   "totals": {
-    "events": 14747,
-    "posts": 2523
+    "events": 14750,
+    "posts": 2524
   },
   "samples": [
     {
-      "post_id": "smpa-00345381",
-      "event_date": "2026-12-19",
-      "time_raw": "11:30~16:00",
-      "place": "동화면세점 앞 <세종대로>",
-      "personnel_raw": "50,000명"
+      "post_id": "smpa-00345382",
+      "event_date": "2026-12-20",
+      "time_raw": "09:30~10:30",
+      "place": "평강제일교회 앞 <오류동>",
+      "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00345381",
-      "event_date": "2026-12-19",
-      "time_raw": "13:00~17:00",
-      "place": "시청 서편 -> 舊 효자PB <세종대로 등>",
-      "personnel_raw": "500명"
-    },
-    {
-      "post_id": "smpa-00345381",
-      "event_date": "2026-12-19",
-      "time_raw": "15:00~18:00",
-      "place": "안국역 1出 -> 광화문역 2出 <세종대로 등>",
-      "personnel_raw": "5,000명"
-    },
-    {
-      "post_id": "smpa-00345381",
-      "event_date": "2026-12-19",
-      "time_raw": "16:00~17:30",
-      "place": "국회의사당역 5出 앞 <여의도동>",
-      "personnel_raw": "5,000명"
-    },
-    {
-      "post_id": "smpa-00345381",
-      "event_date": "2026-12-19",
-      "time_raw": "17:30~19:00",
-      "place": "의정부터 서측 -> 보신각 <세종대로 등>",
-      "personnel_raw": "200명"
-    },
-    {
-      "post_id": "smpa-00345381",
-      "event_date": "2026-12-19",
-      "time_raw": "19:00~20:30",
-      "place": "송현공원 앞 <세종로>",
+      "post_id": "smpa-00345382",
+      "event_date": "2026-12-20",
+      "time_raw": "11:00~13:00",
+      "place": "동화면세점 앞 <태평로1가>",
       "personnel_raw": "10,000명"
+    },
+    {
+      "post_id": "smpa-00345382",
+      "event_date": "2026-12-20",
+      "time_raw": "14:00~16:00",
+      "place": "의사당역 2出 -> 민주당사 <여의도 등>",
+      "personnel_raw": "500명"
     }
   ]
 }
