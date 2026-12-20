@@ -19,9 +19,9 @@
 ### 2.1 환경변수 설정 (`.env`)
 - `.env`에 카카오 자바스크립트 API 키로 활용할 환경 변수 정의:
   ```env
-  VITE_KAKAO_MAP_API_KEY=78739552f1c6811de7a60af79289a2dd
+  VITE_KAKAO_MAP_API_KEY=YOUR_KAKAO_JAVASCRIPT_KEY
   ```
-  *(기존 KAKAO_REST_API_KEY 값을 활용하여 기본값을 세팅하고, 필요시 사용자가 교체 가능하도록 설계)*
+  *(카카오디벨로퍼스의 JavaScript 키를 로컬 환경 변수에 설정합니다. REST API 키는 프런트엔드 변수에 넣지 않습니다.)*
 
 ### 2.2 라우터 수정 (`src/App.jsx`)
 - `VIEWS` 배열에 `"map"`을 추가:
