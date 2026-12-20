@@ -1,47 +1,54 @@
 {
-  "finishedAt": "2026-12-20T01:20:47.467Z",
+  "finishedAt": "2026-12-20T17:53:14.513Z",
   "mode": "same-day",
-  "kstHour": 10,
+  "kstHour": 2,
   "afterHoursFrom": 18,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "window": [
-    "2026-12-20"
+    "2026-12-21"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 3,
-  "withPersonnel": 3,
+  "assemblies": 4,
+  "withPersonnel": 4,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 3,
+  "eventsWritten": 4,
   "totals": {
-    "events": 14750,
-    "posts": 2524
+    "events": 14754,
+    "posts": 2525
   },
   "samples": [
     {
-      "post_id": "smpa-00345382",
-      "event_date": "2026-12-20",
-      "time_raw": "09:30~10:30",
-      "place": "평강제일교회 앞 <오류동>",
-      "personnel_raw": "1,000명"
+      "post_id": "smpa-00345383",
+      "event_date": "2026-12-21",
+      "time_raw": "11:30~12:30",
+      "place": "IBK기업은행 본점 앞 <을지로2가>",
+      "personnel_raw": "2,000명"
     },
     {
-      "post_id": "smpa-00345382",
-      "event_date": "2026-12-20",
-      "time_raw": "11:00~13:00",
-      "place": "동화면세점 앞 <태평로1가>",
-      "personnel_raw": "10,000명"
-    },
-    {
-      "post_id": "smpa-00345382",
-      "event_date": "2026-12-20",
-      "time_raw": "14:00~16:00",
-      "place": "의사당역 2出 -> 민주당사 <여의도 등>",
+      "post_id": "smpa-00345383",
+      "event_date": "2026-12-21",
+      "time_raw": "17:00~19:00",
+      "place": "사랑채 동측 건너편 <효자동>",
       "personnel_raw": "500명"
+    },
+    {
+      "post_id": "smpa-00345383",
+      "event_date": "2026-12-21",
+      "time_raw": "13:00~15:00",
+      "place": "정곡빌딩 남관 앞 <서초동>",
+      "personnel_raw": "500명"
+    },
+    {
+      "post_id": "smpa-00345383",
+      "event_date": "2026-12-21",
+      "time_raw": "14:00~15:00",
+      "place": "민주당사 앞 <여의도>",
+      "personnel_raw": "2,000명"
     }
   ]
 }
