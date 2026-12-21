@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-20T17:53:14.513Z",
+  "finishedAt": "2026-12-21T19:18:37.749Z",
   "mode": "same-day",
-  "kstHour": 2,
+  "kstHour": 4,
   "afterHoursFrom": 18,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "window": [
-    "2026-12-21"
+    "2026-12-22"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14754,
-    "posts": 2525
+    "events": 14758,
+    "posts": 2526
   },
   "samples": [
     {
-      "post_id": "smpa-00345383",
-      "event_date": "2026-12-21",
-      "time_raw": "11:30~12:30",
-      "place": "IBK기업은행 본점 앞 <을지로2가>",
+      "post_id": "smpa-00345468",
+      "event_date": "2026-12-22",
+      "time_raw": "12:00~14:00",
+      "place": "새마을금고중앙회 앞 <삼성동>",
+      "personnel_raw": "300명"
+    },
+    {
+      "post_id": "smpa-00345468",
+      "event_date": "2026-12-22",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00345468",
+      "event_date": "2026-12-22",
+      "time_raw": "15:00~19:00",
+      "place": "한국은행 화폐박물관 앞 <남대문로>",
       "personnel_raw": "2,000명"
     },
     {
-      "post_id": "smpa-00345383",
-      "event_date": "2026-12-21",
-      "time_raw": "17:00~19:00",
-      "place": "사랑채 동측 건너편 <효자동>",
-      "personnel_raw": "500명"
-    },
-    {
-      "post_id": "smpa-00345383",
-      "event_date": "2026-12-21",
-      "time_raw": "13:00~15:00",
-      "place": "정곡빌딩 남관 앞 <서초동>",
-      "personnel_raw": "500명"
-    },
-    {
-      "post_id": "smpa-00345383",
-      "event_date": "2026-12-21",
-      "time_raw": "14:00~15:00",
-      "place": "민주당사 앞 <여의도>",
-      "personnel_raw": "2,000명"
+      "post_id": "smpa-00345468",
+      "event_date": "2026-12-22",
+      "time_raw": "19:00~22:00",
+      "place": "서울역광장 북측 계단 <-> 염천교 <봉래동>",
+      "personnel_raw": "100명"
     }
   ]
 }
