@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-23T02:49:44.928Z",
+  "finishedAt": "2026-12-23T16:48:37.101Z",
   "mode": "same-day",
-  "kstHour": 11,
+  "kstHour": 1,
   "afterHoursFrom": 18,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "window": [
-    "2026-12-23"
+    "2026-12-24"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14762,
-    "posts": 2527
+    "events": 14766,
+    "posts": 2528
   },
   "samples": [
     {
-      "post_id": "smpa-00345533",
-      "event_date": "2026-12-23",
-      "time_raw": "14:00~15:30",
-      "place": "청량리역 5出 -> 연세로 <을지로 등>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00345602",
+      "event_date": "2026-12-24",
+      "time_raw": "11:30~12:30",
+      "place": "새꿈어린이공원 <동자동>",
+      "personnel_raw": "250명"
     },
     {
-      "post_id": "smpa-00345533",
-      "event_date": "2026-12-23",
-      "time_raw": "13:00~17:00",
-      "place": "민주당 중앙당사 앞 -> 舊효자PB 앞 <여의도·효자동>",
-      "personnel_raw": "300명"
-    },
-    {
-      "post_id": "smpa-00345533",
-      "event_date": "2026-12-23",
-      "time_raw": "18:00~20:00",
-      "place": "한국은행 화폐박물관 앞 -> 사랑채 건너편 <효자동>",
+      "post_id": "smpa-00345602",
+      "event_date": "2026-12-24",
+      "time_raw": "12:40~13:00",
+      "place": "한국은행 화폐박물관 앞 <남대문로>",
       "personnel_raw": "2,000명"
     },
     {
-      "post_id": "smpa-00345533",
-      "event_date": "2026-12-23",
-      "time_raw": "18:00~22:30",
-      "place": "연세로 -> 의사당역 2出 <연세로 등>",
-      "personnel_raw": "5,000명"
+      "post_id": "smpa-00345602",
+      "event_date": "2026-12-24",
+      "time_raw": "14:00~16:00",
+      "place": "강남역 바람의언덕 <서초동>",
+      "personnel_raw": "100명"
+    },
+    {
+      "post_id": "smpa-00345602",
+      "event_date": "2026-12-24",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
+      "personnel_raw": "1,000명"
     }
   ]
 }
