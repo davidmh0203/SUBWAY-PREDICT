@@ -1,54 +1,47 @@
 {
-  "finishedAt": "2026-12-24T02:53:37.641Z",
+  "finishedAt": "2026-12-24T16:43:32.263Z",
   "mode": "same-day",
-  "kstHour": 11,
+  "kstHour": 1,
   "afterHoursFrom": 18,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "window": [
-    "2026-12-24"
+    "2026-12-25"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 4,
-  "withPersonnel": 4,
+  "assemblies": 3,
+  "withPersonnel": 3,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 4,
+  "eventsWritten": 3,
   "totals": {
-    "events": 14766,
-    "posts": 2528
+    "events": 14769,
+    "posts": 2529
   },
   "samples": [
     {
-      "post_id": "smpa-00345602",
-      "event_date": "2026-12-24",
-      "time_raw": "11:30~12:30",
-      "place": "새꿈어린이공원 <동자동>",
-      "personnel_raw": "250명"
+      "post_id": "smpa-00345664",
+      "event_date": "2026-12-25",
+      "time_raw": "11:00~13:00",
+      "place": "동화면세점 앞 <세종대로>",
+      "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00345602",
-      "event_date": "2026-12-24",
-      "time_raw": "12:40~13:00",
-      "place": "한국은행 화폐박물관 앞 <남대문로>",
-      "personnel_raw": "2,000명"
+      "post_id": "smpa-00345664",
+      "event_date": "2026-12-25",
+      "time_raw": "15:30~17:00",
+      "place": "舊효자PB 앞 <효자동>",
+      "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00345602",
-      "event_date": "2026-12-24",
-      "time_raw": "14:00~16:00",
-      "place": "강남역 바람의언덕 <서초동>",
-      "personnel_raw": "100명"
-    },
-    {
-      "post_id": "smpa-00345602",
-      "event_date": "2026-12-24",
-      "time_raw": "14:00~14:50",
-      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
-      "personnel_raw": "1,000명"
+      "post_id": "smpa-00345664",
+      "event_date": "2026-12-25",
+      "time_raw": "18:30~20:00",
+      "place": "홍대입구역 7出 <-> 홍대입구역R <양화로 등>",
+      "personnel_raw": "500명"
     }
   ]
 }
