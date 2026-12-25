@@ -1,47 +1,68 @@
 {
-  "finishedAt": "2026-12-25T02:43:58.583Z",
+  "finishedAt": "2026-12-25T16:44:53.503Z",
   "mode": "same-day",
-  "kstHour": 11,
+  "kstHour": 1,
   "afterHoursFrom": 18,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "window": [
-    "2026-12-25"
+    "2026-12-26"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 3,
-  "withPersonnel": 3,
+  "assemblies": 6,
+  "withPersonnel": 6,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 3,
+  "eventsWritten": 6,
   "totals": {
-    "events": 14769,
-    "posts": 2529
+    "events": 14775,
+    "posts": 2530
   },
   "samples": [
     {
-      "post_id": "smpa-00345664",
-      "event_date": "2026-12-25",
-      "time_raw": "11:00~13:00",
-      "place": "동화면세점 앞 <세종대로>",
+      "post_id": "smpa-00345665",
+      "event_date": "2026-12-26",
+      "time_raw": "11:00~17:00",
+      "place": "동화면세점~대한문 <세종대로>",
+      "personnel_raw": "50,000명"
+    },
+    {
+      "post_id": "smpa-00345665",
+      "event_date": "2026-12-26",
+      "time_raw": "12:00~18:00",
+      "place": "서울역 4出 -> 舊 효자PB <세종대로 등>",
+      "personnel_raw": "2,000명"
+    },
+    {
+      "post_id": "smpa-00345665",
+      "event_date": "2026-12-26",
+      "time_raw": "13:00~17:00",
+      "place": "시청역 8出 -> 舊 효자PB <세종대로 등>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00345665",
+      "event_date": "2026-12-26",
+      "time_raw": "14:00~16:30",
+      "place": "서울중앙우체국 -> 사랑채 동측 건너편 <세종대로 등>",
       "personnel_raw": "500명"
     },
     {
-      "post_id": "smpa-00345664",
-      "event_date": "2026-12-25",
-      "time_raw": "15:30~17:00",
-      "place": "舊효자PB 앞 <효자동>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00345665",
+      "event_date": "2026-12-26",
+      "time_raw": "15:00~18:00",
+      "place": "안국역 1出 -> 광화문역 2出 <세종대로 등>",
+      "personnel_raw": "5,000명"
     },
     {
-      "post_id": "smpa-00345664",
-      "event_date": "2026-12-25",
-      "time_raw": "18:30~20:00",
-      "place": "홍대입구역 7出 <-> 홍대입구역R <양화로 등>",
-      "personnel_raw": "500명"
+      "post_id": "smpa-00345665",
+      "event_date": "2026-12-26",
+      "time_raw": "17:30~19:30",
+      "place": "의정부터 서측 -> 보신각 <세종대로 등>",
+      "personnel_raw": "200명"
     }
   ]
 }
