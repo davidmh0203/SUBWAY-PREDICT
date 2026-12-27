@@ -1,46 +1,53 @@
 {
-  "finishedAt": "2026-12-27T01:49:44.595Z",
+  "finishedAt": "2026-12-27T16:28:27.255Z",
   "mode": "same-day",
-  "kstHour": 10,
+  "kstHour": 1,
   "afterHoursFrom": 18,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "window": [
-    "2026-12-27"
+    "2026-12-28"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 3,
-  "withPersonnel": 3,
+  "assemblies": 4,
+  "withPersonnel": 4,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 3,
+  "eventsWritten": 4,
   "totals": {
-    "events": 14778,
-    "posts": 2531
+    "events": 14782,
+    "posts": 2532
   },
   "samples": [
     {
-      "post_id": "smpa-00345667",
-      "event_date": "2026-12-27",
-      "time_raw": "09:30~10:30",
-      "place": "평강제일교회 앞 <오류동>",
+      "post_id": "smpa-00345668",
+      "event_date": "2026-12-28",
+      "time_raw": "10:00~11:30",
+      "place": "DL이앤씨 앞 <마곡동>",
+      "personnel_raw": "200명"
+    },
+    {
+      "post_id": "smpa-00345668",
+      "event_date": "2026-12-28",
+      "time_raw": "11:00~13:00",
+      "place": "홈플러스 본사 앞 <등촌동>",
+      "personnel_raw": "100명"
+    },
+    {
+      "post_id": "smpa-00345668",
+      "event_date": "2026-12-28",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
       "personnel_raw": "1,000명"
     },
     {
-      "post_id": "smpa-00345667",
-      "event_date": "2026-12-27",
-      "time_raw": "11:00~13:00",
-      "place": "동화면세점 앞 <태평로1가>",
-      "personnel_raw": "10,000명"
-    },
-    {
-      "post_id": "smpa-00345667",
-      "event_date": "2026-12-27",
-      "time_raw": "14:00~16:00",
-      "place": "교보빌딩 -> 효령빌딩 <세종대로 등>",
+      "post_id": "smpa-00345668",
+      "event_date": "2026-12-28",
+      "time_raw": "17:30~18:30",
+      "place": "교직원공제회 앞 <여의도>",
       "personnel_raw": "500명"
     }
   ]
