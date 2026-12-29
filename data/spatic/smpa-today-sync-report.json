@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-29T04:22:39.673Z",
+  "finishedAt": "2026-12-29T18:58:17.512Z",
   "mode": "same-day",
-  "kstHour": 13,
+  "kstHour": 3,
   "afterHoursFrom": 18,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "window": [
-    "2026-12-29"
+    "2026-12-30"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14786,
-    "posts": 2533
+    "events": 14790,
+    "posts": 2534
   },
   "samples": [
     {
-      "post_id": "smpa-00345757",
-      "event_date": "2026-12-29",
-      "time_raw": "08:00~09:00",
-      "place": "기업은행 앞 <장교동>",
-      "personnel_raw": "200명"
-    },
-    {
-      "post_id": "smpa-00345757",
-      "event_date": "2026-12-29",
-      "time_raw": "08:30~09:30",
-      "place": "교직원공제회 사옥 앞 <여의도>",
-      "personnel_raw": "500명"
-    },
-    {
-      "post_id": "smpa-00345757",
-      "event_date": "2026-12-29",
+      "post_id": "smpa-00345838",
+      "event_date": "2026-12-30",
       "time_raw": "11:30~12:30",
-      "place": "시청 동편 앞 <을지로>",
-      "personnel_raw": "500명"
+      "place": "예금보험공사 앞 <다동>",
+      "personnel_raw": "700명"
     },
     {
-      "post_id": "smpa-00345757",
-      "event_date": "2026-12-29",
-      "time_raw": "19:00~21:00",
-      "place": "사랑채 동측 건너편 <효자동>",
+      "post_id": "smpa-00345838",
+      "event_date": "2026-12-30",
+      "time_raw": "14:00~15:00",
+      "place": "그레이츠 숭례빌딩 앞 <남대문로5가>",
       "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00345838",
+      "event_date": "2026-12-30",
+      "time_raw": "17:00~21:00",
+      "place": "사랑채 동측 건너편 <효자로>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00345838",
+      "event_date": "2026-12-30",
+      "time_raw": "19:00~20:00",
+      "place": "평강제일교회 앞 <오류동>",
+      "personnel_raw": "500명"
     }
   ]
 }
