@@ -1,11 +1,11 @@
 {
-  "finishedAt": "2026-12-29T18:58:17.512Z",
+  "finishedAt": "2026-12-30T17:13:00.673Z",
   "mode": "same-day",
-  "kstHour": 3,
+  "kstHour": 2,
   "afterHoursFrom": 18,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "window": [
-    "2026-12-30"
+    "2026-12-31"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
@@ -18,37 +18,37 @@
   "errors": 0,
   "eventsWritten": 4,
   "totals": {
-    "events": 14790,
-    "posts": 2534
+    "events": 14794,
+    "posts": 2535
   },
   "samples": [
     {
-      "post_id": "smpa-00345838",
-      "event_date": "2026-12-30",
-      "time_raw": "11:30~12:30",
-      "place": "예금보험공사 앞 <다동>",
-      "personnel_raw": "700명"
+      "post_id": "smpa-00345897",
+      "event_date": "2026-12-31",
+      "time_raw": "11:00~21:00",
+      "place": "TV조선 스튜디오 앞 <가산동>",
+      "personnel_raw": "200명"
     },
     {
-      "post_id": "smpa-00345838",
-      "event_date": "2026-12-30",
-      "time_raw": "14:00~15:00",
-      "place": "그레이츠 숭례빌딩 앞 <남대문로5가>",
+      "post_id": "smpa-00345897",
+      "event_date": "2026-12-31",
+      "time_raw": "11:30~13:30",
+      "place": "동화면세점~서울시의회 <세종대로>",
+      "personnel_raw": "7,000명"
+    },
+    {
+      "post_id": "smpa-00345897",
+      "event_date": "2026-12-31",
+      "time_raw": "13:00~15:00",
+      "place": "강남경찰서 앞 <대치동>",
+      "personnel_raw": "150명"
+    },
+    {
+      "post_id": "smpa-00345897",
+      "event_date": "2026-12-31",
+      "time_raw": "14:00~14:50",
+      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
       "personnel_raw": "1,000명"
-    },
-    {
-      "post_id": "smpa-00345838",
-      "event_date": "2026-12-30",
-      "time_raw": "17:00~21:00",
-      "place": "사랑채 동측 건너편 <효자로>",
-      "personnel_raw": "1,000명"
-    },
-    {
-      "post_id": "smpa-00345838",
-      "event_date": "2026-12-30",
-      "time_raw": "19:00~20:00",
-      "place": "평강제일교회 앞 <오류동>",
-      "personnel_raw": "500명"
     }
   ]
 }
