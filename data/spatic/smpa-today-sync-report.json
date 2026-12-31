@@ -1,54 +1,33 @@
 {
-  "finishedAt": "2026-12-31T02:58:11.011Z",
+  "finishedAt": "2026-12-31T17:26:22.419Z",
   "mode": "same-day",
-  "kstHour": 11,
+  "kstHour": 2,
   "afterHoursFrom": 18,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "window": [
-    "2026-12-31"
+    "2027-01-01"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 4,
-  "withPersonnel": 4,
+  "assemblies": 1,
+  "withPersonnel": 1,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 4,
+  "eventsWritten": 1,
   "totals": {
-    "events": 14794,
-    "posts": 2535
+    "events": 14795,
+    "posts": 2536
   },
   "samples": [
     {
-      "post_id": "smpa-00345897",
-      "event_date": "2026-12-31",
-      "time_raw": "11:00~21:00",
-      "place": "TV조선 스튜디오 앞 <가산동>",
-      "personnel_raw": "200명"
-    },
-    {
-      "post_id": "smpa-00345897",
-      "event_date": "2026-12-31",
-      "time_raw": "11:30~13:30",
-      "place": "동화면세점~서울시의회 <세종대로>",
-      "personnel_raw": "7,000명"
-    },
-    {
-      "post_id": "smpa-00345897",
-      "event_date": "2026-12-31",
-      "time_raw": "13:00~15:00",
-      "place": "강남경찰서 앞 <대치동>",
-      "personnel_raw": "150명"
-    },
-    {
-      "post_id": "smpa-00345897",
-      "event_date": "2026-12-31",
-      "time_raw": "14:00~14:50",
-      "place": "신논현역 7出 -> 교대역 7出 <강남대로 등>",
-      "personnel_raw": "1,000명"
+      "post_id": "smpa-00345961",
+      "event_date": "2027-01-01",
+      "time_raw": "18:00~21:00",
+      "place": "신촌역 2出 ⇄ 연세로 <연세로 등>",
+      "personnel_raw": "100명"
     }
   ]
 }
