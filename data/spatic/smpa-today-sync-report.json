@@ -1,33 +1,68 @@
 {
-  "finishedAt": "2027-01-01T03:05:15.305Z",
+  "finishedAt": "2027-01-01T17:38:52.241Z",
   "mode": "same-day",
-  "kstHour": 12,
+  "kstHour": 2,
   "afterHoursFrom": 18,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "window": [
-    "2027-01-01"
+    "2027-01-02"
   ],
   "source": "smpa-nd54882",
   "postsMatched": 1,
   "fetched": 1,
   "skippedCache": 0,
-  "assemblies": 1,
-  "withPersonnel": 1,
+  "assemblies": 6,
+  "withPersonnel": 6,
   "empty": 0,
   "skippedNoPersonnel": 0,
   "errors": 0,
-  "eventsWritten": 1,
+  "eventsWritten": 6,
   "totals": {
-    "events": 14795,
-    "posts": 2536
+    "events": 14801,
+    "posts": 2537
   },
   "samples": [
     {
-      "post_id": "smpa-00345961",
-      "event_date": "2027-01-01",
-      "time_raw": "18:00~21:00",
-      "place": "신촌역 2出 ⇄ 연세로 <연세로 등>",
-      "personnel_raw": "100명"
+      "post_id": "smpa-00345962",
+      "event_date": "2027-01-02",
+      "time_raw": "11:30~16:00",
+      "place": "동화면세점~원표공원 앞 인도 <세종대로>",
+      "personnel_raw": "50,000명"
+    },
+    {
+      "post_id": "smpa-00345962",
+      "event_date": "2027-01-02",
+      "time_raw": "13:00~17:00",
+      "place": "시청 서편 → 舊)효자PB <세종대로 등>",
+      "personnel_raw": "1,000명"
+    },
+    {
+      "post_id": "smpa-00345962",
+      "event_date": "2027-01-02",
+      "time_raw": "13:00~20:00",
+      "place": "삼성전자 서초사옥 앞 1개 차로 <서초동>",
+      "personnel_raw": "300명"
+    },
+    {
+      "post_id": "smpa-00345962",
+      "event_date": "2027-01-02",
+      "time_raw": "13:30~18:00",
+      "place": "서울노인복지센터 → 사랑채 동측 건너편 <경운동>",
+      "personnel_raw": "3,000명"
+    },
+    {
+      "post_id": "smpa-00345962",
+      "event_date": "2027-01-02",
+      "time_raw": "14:00~16:30",
+      "place": "파고다타워 ⇄ 신논현역 3出 <강남대로 등>",
+      "personnel_raw": "500명"
+    },
+    {
+      "post_id": "smpa-00345962",
+      "event_date": "2027-01-02",
+      "time_raw": "15:00~18:00",
+      "place": "안국역 1出 → 광화문KT 건너편 <세종대로 등>",
+      "personnel_raw": "5,000명"
     }
   ]
 }
